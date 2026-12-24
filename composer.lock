@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ffde0ef16314e708c2c3ccee46d7da2d",
+    "content-hash": "d455f973cb88344305f8ff424b3cc0c1",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -8389,7 +8389,7 @@
                 }
             ],
             "description": "Provides an image toolkit to integrate ImageMagick with the Image API.",
-            "homepage": "https://www.drupal.org/project/imagemagick",
+            "homepage": "https://classic.drupal.org/project/imagemagick",
             "keywords": [
                 "Media",
                 "Minimally maintained"
@@ -14516,17 +14516,17 @@
         },
         {
             "name": "drupal/views_bulk_operations",
-            "version": "4.4.11",
+            "version": "4.4.12",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/views_bulk_operations.git",
-                "reference": "4.4.11"
+                "reference": "4.4.12"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/views_bulk_operations-4.4.11.zip",
-                "reference": "4.4.11",
-                "shasum": "acd93b861d09a0480af6dbc1ff4579ca86810f54"
+                "url": "https://ftp.drupal.org/files/projects/views_bulk_operations-4.4.12.zip",
+                "reference": "4.4.12",
+                "shasum": "74d4d1d3ee58d13b2295e96cbf5afa1d5a97b2ab"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11"
@@ -14546,8 +14546,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "4.4.11",
-                    "datestamp": "1797412418",
+                    "version": "4.4.12",
+                    "datestamp": "1798103095",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -14583,7 +14583,7 @@
                 "issues": "https://www.drupal.org/project/issues/views_bulk_operations?version=any_4.",
                 "docs": "https://www.drupal.org/docs/contributed-modules/views-bulk-operations-vbo"
             },
-            "published-time": "2026-12-16T09:13:18+00:00"
+            "published-time": "2026-12-24T09:04:34+00:00"
         },
         {
             "name": "drupal/views_data_export",
@@ -14865,28 +14865,26 @@
         },
         {
             "name": "drupal/webform",
-            "version": "6.3.2",
+            "version": "dev-6.3.x",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/webform.git",
-                "reference": "6.3.2"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/webform-6.3.2.zip",
-                "reference": "6.3.2",
-                "shasum": "0109781672699a81ac30ddc8ab2d500050e6fed5"
+                "reference": "b003c21d21c49408f49896c6c3d12b869912e9c5"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11.0"
             },
+            "conflict": {
+                "drupal/devel": "<5.2"
+            },
             "require-dev": {
                 "drupal/address": "^2.0",
+                "drupal/antibot": "^2.0",
                 "drupal/captcha": "^2.0",
                 "drupal/chosen": "^4.0",
                 "drupal/clientside_validation": "^4.0",
                 "drupal/clientside_validation_jquery": "*",
-                "drupal/devel": "^5.0",
+                "drupal/devel": "^5.2",
                 "drupal/entity": "^1.0",
                 "drupal/entity_print": "^2.0",
                 "drupal/hal": "^2.0",
@@ -14920,12 +14918,15 @@
             },
             "type": "drupal-module",
             "extra": {
+                "branch-alias": {
+                    "dev-6.3.x": "6.3.x-dev"
+                },
                 "drupal": {
-                    "version": "6.3.2",
-                    "datestamp": "1796837556",
+                    "version": "6.3.2+143-dev",
+                    "datestamp": "1798051125",
                     "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
+                        "status": "not-covered",
+                        "message": "Dev releases are not covered by Drupal security advisories."
                     }
                 },
                 "drush": {
@@ -14973,8 +14974,7 @@
                 "issues": "https://www.drupal.org/project/issues/webform?version=8.x",
                 "docs": "https://www.drupal.org/docs/8/modules/webform",
                 "forum": "https://drupal.stackexchange.com/questions/tagged/webform"
-            },
-            "published-time": "2026-12-09T17:30:35+00:00"
+            }
         },
         {
             "name": "drupal/xmlsitemap",
@@ -15866,16 +15866,16 @@
         },
         {
             "name": "google/recaptcha",
-            "version": "2.3.0",
+            "version": "2.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/google/recaptcha.git",
-                "reference": "65288f22274185436608ddea9d7aa8282e6eff45"
+                "reference": "458a61e8a3aa4ffd05cedf2f933b8a2f39503870"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/google/recaptcha/zipball/65288f22274185436608ddea9d7aa8282e6eff45",
-                "reference": "65288f22274185436608ddea9d7aa8282e6eff45",
+                "url": "https://api.github.com/repos/google/recaptcha/zipball/458a61e8a3aa4ffd05cedf2f933b8a2f39503870",
+                "reference": "458a61e8a3aa4ffd05cedf2f933b8a2f39503870",
                 "shasum": ""
             },
             "require": {
@@ -15895,7 +15895,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "2.3.x-dev"
+                    "dev-main": "2.4.x-dev"
                 }
             },
             "autoload": {
@@ -15907,7 +15907,7 @@
             "license": [
                 "BSD-3-Clause"
             ],
-            "description": "Client library for reCAPTCHA, a free service that protects websites from spam and abuse.",
+            "description": "Client library for the Google reCAPTCHA siteverify API.",
             "homepage": "https://www.google.com/recaptcha/",
             "keywords": [
                 "Abuse",
@@ -15916,12 +15916,12 @@
                 "spam"
             ],
             "support": {
-                "forum": "https://groups.google.com/forum/#!forum/recaptcha",
+                "docs": "https://developers.google.com/recaptcha/",
                 "issues": "https://github.com/google/recaptcha/issues",
                 "source": "https://github.com/google/recaptcha"
             },
-            "time": "2026-12-16T13:42:04+00:00",
-            "published-time": "2026-12-16T13:46:05+00:00"
+            "time": "2026-12-23T22:06:21+00:00",
+            "published-time": "2026-12-23T22:09:39+00:00"
         },
         {
             "name": "grasmash/expander",
@@ -17002,16 +17002,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.11.1",
+            "version": "2.11.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "8e4f42619bc20a38add5d6b901420d5fea19b98d"
+                "reference": "e1721303431039810a04f0adab57fa1f84524bd7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/8e4f42619bc20a38add5d6b901420d5fea19b98d",
-                "reference": "8e4f42619bc20a38add5d6b901420d5fea19b98d",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/e1721303431039810a04f0adab57fa1f84524bd7",
+                "reference": "e1721303431039810a04f0adab57fa1f84524bd7",
                 "shasum": ""
             },
             "require": {
@@ -17101,8 +17101,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-22T01:44:06+00:00",
-            "published-time": "2026-12-22T01:50:10+00:00"
+            "time": "2026-12-23T22:35:43+00:00",
+            "published-time": "2026-12-23T22:37:23+00:00"
         },
         {
             "name": "league/config",
@@ -31997,6 +31997,7 @@
         "drupal/search_api_location": 20,
         "drupal/search_api_solr": 20,
         "drupal/token": 20,
+        "drupal/webform": 20,
         "npm-asset/accessible360--accessible-slick": 20
     },
     "prefer-stable": true,
